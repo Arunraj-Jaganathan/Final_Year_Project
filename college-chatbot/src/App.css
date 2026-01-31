@@ -1,0 +1,72 @@
+/* App.css - Clean Minimal Styles */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f8fafc;
+}
+
+.main-content {
+  flex: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.about-panel {
+  background: white;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.about-panel h2 {
+  color: #1e293b;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.about-panel p {
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+.about-panel h3 {
+  color: #334155;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.about-panel ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-panel li {
+  padding: 8px 0;
+  padding-left: 24px;
+  position: relative;
+  color: #475569;
+}
+
+.about-panel li:before {
+  content: "•";
+  color: #3b82f6;
+  position: absolute;
+  left: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 16px;
+  }
+  
+  .about-panel {
+    padding: 24px;
+  }
+}
